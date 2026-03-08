@@ -1,0 +1,22 @@
+// Partials
+@use './partials/tokens';
+@use './partials/ng-select';
+@use './partials/ngb-datepicker';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: var(--color-dark-text);
+  background: var(--color-bg);
+  height: 100%;
+}
+

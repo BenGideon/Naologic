@@ -1,0 +1,107 @@
+<table class="timeline-table">
+  <thead>
+    <tr>
+      <!-- Sticky corner: Work Center label -->
+      <th class="col-work-center" scope="col">Work Center</th>
+
+      <!-- Timeline column headers -->
+      @for (col of columns; track col.date.getTime()) {
+        <th
+          class="col-header"
+          scope="col"
+          [style.width.px]="colWidth()"
+        >
+          <span class="col-header__label">{{ col.label }}</span>
+        </th>
+      }
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (wc of workCenters; track wc.docId; let isFirst = $first) {
+      <tr
+        class="timeline-row"
+        [class.timeline-row--first]="isFirst"
+        [class.timeline-row--hovered]="hoveredRowId() === wc.docId"
+        (mouseenter)="hoveredRowId.set(wc.docId)"
+        (mouseleave)="hoveredRowId.set(null)"
+        (click)="rowClicked.emit({ event: $event, workCenterId: wc.docId })"
+      >
+        <!-- Sticky work center name cell -->
+        <td
+          class="cell-work-center"
+          [class.cell-work-center--hovered]="hoveredRowId() === wc.docId"
+          (click)="$event.stopPropagation()"
+        >
+          {{ wc.data.name }}
+        </td>
+
+        <!-- Single cell spanning all timeline columns -->
+        <td
+          class="cell-timeline"
+          [class.cell-timeline--hovered]="hoveredRowId() === wc.docId"
+          [attr.colspan]="columns.length"
+        >
+          <div
+            class="cell-timeline-inner"
+            (mousemove)="onTimelineMouseMove($event)"
+            (mouseleave)="onTimelineMouseLeave()"
+          >
+            <!-- Column cells (for grid lines) -->
+            @for (col of columns; track col.date.getTime()) {
+              <div
+                class="timeline-cell"
+                [class.timeline-cell--current]="col.isCurrent"
+                [style.width.px]="colWidth()"
+              ></div>
+            }
+
+            <!-- Current date indicator (first row only) -->
+            @if (isFirst && currentColLeftPx >= 0) {
+              <app-current-date-indicator
+                [zoom]="zoom"
+                [style.left.px]="currentColLeftPx"
+              ></app-current-date-indicator>
+            }
+
+            <!-- Add work order button (blank-space hover) -->
+            @if (hoveredRowId() === wc.docId && hoverX() !== null && !isPointerOverBar(wc.docId, hoverX()!)) {
+              <app-add-work-order-btn
+                [isFirst]="isFirst"
+                [style.left.px]="addBtnLeftPx(hoverX()!)"
+              ></app-add-work-order-btn>
+            }
+
+            <!-- Work order bars -->
+            @for (bar of getBarsForRow(wc.docId); track bar.workOrder.docId) {
+              <app-work-order-bar
+                [workOrder]="bar.workOrder"
+                [leftPx]="bar.leftPx"
+                [widthPx]="bar.widthPx"
+                (editClicked)="editBar.emit($event)"
+                (deleteClicked)="deleteBar.emit($event)"
+                (click)="$event.stopPropagation()"
+              ></app-work-order-bar>
+            }
+          </div>
+        </td>
+      </tr>
+    }
+
+    <!-- Fill row: no data, expands to fill remaining viewport height -->
+    <tr class="timeline-row--fill">
+      <td class="cell-work-center"></td>
+      <td class="cell-timeline" [attr.colspan]="columns.length">
+        <div class="cell-timeline-inner">
+          @for (col of columns; track col.date.getTime()) {
+            <div
+              class="timeline-cell"
+              [class.timeline-cell--current]="col.isCurrent"
+              [style.width.px]="colWidth()"
+            ></div>
+          }
+        </div>
+      </td>
+    </tr>
+  </tbody>
+</table>

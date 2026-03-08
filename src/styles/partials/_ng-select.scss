@@ -1,0 +1,184 @@
+// ── ng-select overrides ───────────────────────────────────────────────────────
+// Base styles applied to every ng-select instance.
+.ng-select .ng-select-container {
+ border: none;
+
+  &:hover {
+    box-shadow: none;
+  }
+}
+
+//Combined Action Menu Select and Timescale  
+.zoom-select .ng-dropdown-panel .ng-option.ng-option-selected,
+.zoom-select .ng-dropdown-panel .ng-option.ng-option-marked, 
+.action-menu-select .ng-dropdown-panel .ng-option.ng-option-selected,
+.action-menu-select .ng-dropdown-panel .ng-option.ng-option-marked {
+  background-color: var(--color-row-hover) !important;
+  color: var(--color-primary) !important;
+}
+
+// Action menu select trigger (three-dot button appearance)
+.action-menu-select {
+  width: 24px;
+  height: 24px;
+
+  &.ng-select .ng-select-container {
+    width: 24px;
+    height: 24px;
+    min-height: 24px;
+    background: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:hover {
+      background-color: var(--color-shadow-border);
+      box-shadow: none;
+    }
+
+    .ng-value-container {
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      flex-wrap: nowrap;
+    }
+  }
+
+  .ng-arrow-wrapper {
+    display: none;
+  }
+
+  &.ng-select-opened .ng-select-container {
+    background-color: var(--color-shadow-border);
+    box-shadow: none;
+  }
+
+  &.ng-select.ng-select-opened.ng-select-bottom>.ng-select-container {
+     border-bottom-right-radius: 5px; 
+     border-bottom-left-radius: 5px; 
+  }
+}
+
+// Action menu dropdown panel (used by work-order-edit-menu-dropdown)
+.action-menu-select .ng-value{
+  display: flex;
+}
+.action-menu-select .ng-dropdown-panel {
+  width: 200px;
+  top: calc(100% + 5px);
+  left: auto;
+  border-radius: 5px;
+  border: 1px solid var(--color-divider);
+  box-shadow: 0 0 0 1px rgba(104, 113, 150, 0.1),
+    0 2.5px 3px -1.5px var(--color-shadow-soft),
+    0 4.5px 5px -1px var(--color-shadow-border);
+  background: var(--color-bg);
+
+  .ng-dropdown-panel-items {
+    padding-block: 12px;
+  }
+
+  .ng-option {
+    height: 28px;
+    padding: 5px 12px;
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-dark-text);
+    cursor: pointer;
+
+    &:last-child {
+      color: var(--color-primary);
+    }
+
+    &.ng-option-marked {
+      background: var(--color-row-hover) !important;
+      color: var(--color-dark-text) !important;
+    }
+
+    &:last-child.ng-option-marked {
+      color: var(--color-primary) !important;
+    }
+  }
+}
+
+//Timescale ng-select
+.zoom-select {
+  width: 71px;
+  height: 25px;
+  border-radius: 0px 5px 5px 0px;
+
+  &.ng-select .ng-select-container {
+    width: 71px;
+    height: 25px;
+    min-height: 25px;
+    border-radius: 0px 5px 5px 0px;
+  }
+
+  &.ng-select .ng-select-container .ng-value-container {
+    padding-left: 8px;
+  }
+
+  .ng-arrow-wrapper .ng-arrow {
+    display: none !important;
+  }
+  .ng-arrow-wrapper {
+    width: 23px;
+    height: 5px;
+    padding: 0;
+    background-image: url('/assets/images/Nao_Icons/Line/Arrow/Simple/Down.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+  }
+
+  .ng-dropdown-panel {
+    left: -85px;
+    width: 200px;
+    height: auto;
+    box-shadow: 0 0 0 1px rgba(104, 113, 150, 0.1),
+      0 2.5px 3px -1.5px var(--color-shadow-soft),
+      0 4.5px 5px -1px var(--color-shadow-border);
+    border-radius: 5px;
+    background-color: var(--color-bg);
+    border: none;
+    top: calc(100% + 5px);
+  }
+
+  .ng-dropdown-panel .ng-dropdown-panel-items {
+    padding-block:12px;
+  }
+
+  .ng-dropdown-panel .ng-dropdown-panel-items .ng-option {
+    height: 28px;
+    cursor: pointer;
+    padding: 5px 12px;
+  }
+
+  .ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-marked .ng-option-label,
+  .ng-dropdown-panel .ng-dropdown-panel-items .ng-option.ng-option-selected .ng-option-label {
+    font-weight: var(--font-weight-normal);
+    background-color: var(--color-row-hover);
+    color: var(--color-primary);
+  }
+
+  .ng-dropdown-panel.ng-select-bottom .ng-dropdown-panel-items .ng-option:last-child {
+    border-radius: 0;
+  }
+
+   .ng-value {
+    font-size: var(--font-size-sm);
+    color: var(--color-primary);
+    font-weight: var(--font-weight-medium);
+  }
+
+
+  
+  
+}

@@ -1,0 +1,38 @@
+// Panel overlay — dims the main content
+.panel-overlay {
+  position: fixed;
+  inset: 0;
+  background: color-mix(in srgb, var(--color-grid-bg) 50%, transparent);
+  z-index: 100;
+}
+
+// Slide-out panel
+.panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 591px;
+  height: 100vh;
+  background: var(--color-bg);
+  z-index: 101;
+  display: flex;
+  flex-direction: column;
+  animation: slideIn 0.22s ease-out;
+  overflow-y: auto;
+  box-shadow: 0 5px 15px 0 var(--color-shadow-border), 0 2.5px 3px -1.5px var(--color-shadow-soft), 0 4.5px 5px -1px var(--color-shadow-border);
+  border-radius: 12px 0px 0px 12px;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes slideOut {
+  from { transform: translateX(0); }
+  to   { transform: translateX(100%); }
+}
+
+.panel--closing {
+  animation: slideOut 0.22s ease-out forwards;
+}

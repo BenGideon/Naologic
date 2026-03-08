@@ -1,0 +1,32 @@
+//This component uses ng-select. Please go to the global ng-select partial for its styling.
+
+
+.timescale-wrapper {
+  display: flex;
+  padding-top: 26px;
+  padding-bottom: 24px;
+  padding-left: 24px;
+}
+
+.timescale-bar {
+  display: flex;
+  box-shadow: 1px 2.5px 3px -1.5px var(--color-shadow-soft);
+  border-radius: 0px 5px 5px 0px;
+}
+
+.timescale-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-secondary);
+  background: var(--color-timescale-label-bg);
+  border-right: none;
+  border-radius: 5px 0 0 5px;
+  padding: 4px 8px 5px 8px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  font-weight: var(--font-weight-normal);
+  letter-spacing: normal;
+  line-height: var(--line-height-xs);
+}
+

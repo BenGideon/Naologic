@@ -1,0 +1,10 @@
+:host {
+  position: absolute;
+  top: 34px; // below the sticky header row
+  bottom: 0;
+  width: 1px;
+  background: var(--color-primary);
+  opacity: 0.6;
+  z-index: 4;
+  pointer-events: none;
+}

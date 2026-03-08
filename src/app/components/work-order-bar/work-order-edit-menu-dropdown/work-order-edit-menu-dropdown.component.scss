@@ -1,0 +1,20 @@
+// Hide by default; reveal on parent bar hover or while menu is open
+:host {
+  display: none;
+  margin-left: auto;
+}
+
+:host-context(.wo-bar:hover),
+:host-context(.wo-bar--menu-open) {
+  display: flex;
+}
+
+// Dot styles live here because they render inside this component's template (ng-label-tmp)
+.dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  flex-shrink: 0;
+  margin-right: 1px;
+}

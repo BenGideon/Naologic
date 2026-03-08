@@ -1,0 +1,70 @@
+// ── Design tokens ─────────────────────────────────────────────────────────────
+:root {
+  --color-primary: rgb(62, 64, 219);
+  --color-dark-text: #020828;
+  --color-panel-title: #2f3059;
+  --color-secondary: #687196;
+  --color-bg: #ffffff;
+  --color-grid-bg: #f6f8fb;
+  --color-row-alt: #fafbfd;
+  --color-row-hover: #eef0ff;
+  --color-divider: #e6ebf0;
+  --color-current-month-bg: #d4d7ff;
+
+  --color-open-bg: #e4fdff;
+  --color-open-border: #cefbff;
+  --color-open-text: #00b0bf;
+  --color-open-bar-bg: #e4fdff;
+  --color-open-bar-border: #cefbff;
+
+  --color-in-progress-bg: #d6d8ff;
+  --color-in-progress-text: #3e40db;
+  --color-in-progress-bar-bg: #ecedff;
+  --color-in-progress-bar-border: #dedeff;
+
+  --color-complete-bg: #e1ffcb;
+  --color-complete-text: #08a268;
+  --color-complete-bar-bg: #f8fff3;
+  --color-complete-bar-border: #d1f9b3;
+
+  --color-blocked-bg: #fceeb5;
+  --color-blocked-text: #b13600;
+  --color-blocked-bar-bg: #fffbf0;
+  --color-blocked-bar-border: #fff4cf;
+
+  --color-shadow-soft: rgba(200, 207, 233, 1);
+  --color-shadow-border: rgba(216, 220, 235, 1);
+
+  --color-primary-btn-shadow: rgba(200, 206, 233, 1);
+  --color-primary-btn-hover: #3133b8;
+
+  --color-input-focus-ring: rgba(170, 175, 255, 1);
+  --color-input-focus-ring-tint: rgba(62, 64, 219, 0.15);
+  --color-error: #e53e3e;
+  --color-placeholder: #aab2c8;
+
+  --color-overlap-error-bg: #fff5f5;
+  --color-overlap-error-border: #feb2b2;
+  --color-overlap-error-text: #c53030;
+
+  --color-timescale-label-bg: rgba(241, 243, 248, 0.75);
+
+  --line-height-xs: 16px;
+  --line-height-sm: 17px;
+  --line-height-base: 18px;
+  --line-height-md: 19px;
+  --line-height-lg: 24px;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 16px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+
+  --font-family: 'Circular-Std', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}

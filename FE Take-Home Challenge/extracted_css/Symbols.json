@@ -1,0 +1,1972 @@
+[
+  {
+    "name": "Controls/Text Field/Dropdown",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 0,
+      "local_y": 0,
+      "abs_x": 0,
+      "abs_y": 0,
+      "width": 282,
+      "height": 62,
+      "layout": "auto (inferred)",
+      "layout_axis": "horizontal",
+      "layout_anchor": 0
+    },
+    "css": {
+      "width": "282px",
+      "height": "62px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "AI training model",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 0,
+          "abs_x": 0,
+          "abs_y": 0,
+          "width": 282,
+          "height": 16,
+          "edge_distances": {
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 46
+          },
+          "constraints": [
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "282px",
+          "height": "16px",
+          "font-family": "CircularStd-Regular",
+          "font-size": "14px",
+          "color": "rgb(103, 112, 149)",
+          "color_hex": "#677095",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "AI training model"
+      },
+      {
+        "name": "Rectangle 7",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 24,
+          "abs_x": 0,
+          "abs_y": 24,
+          "width": 282,
+          "height": 38,
+          "edge_distances": {
+            "top": 24,
+            "left": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "constraints": [
+            "pin-right",
+            "pin-left"
+          ]
+        },
+        "css": {
+          "width": "282px",
+          "height": "38px",
+          "fills": [
+            {
+              "background": "rgb(255, 255, 255)",
+              "background_hex": "#ffffff",
+              "fill_type": "solid"
+            }
+          ],
+          "borders": [
+            {
+              "border": "1px solid rgb(216, 220, 234)",
+              "border_position": "inside",
+              "border_color_hex": "#d8dcea"
+            }
+          ],
+          "box-shadow": "0px 1px 0.5px -1px rgb(216, 220, 234), 0px 1.5px 3px -1.5px rgb(199, 207, 233)",
+          "border-radius": "5px"
+        },
+        "children": []
+      },
+      {
+        "name": "Dropdown field",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 8.6,
+          "local_y": 35,
+          "abs_x": 8.6,
+          "abs_y": 35,
+          "width": 209,
+          "height": 16,
+          "edge_distances": {
+            "top": 35,
+            "left": 8.6,
+            "right": 64.4,
+            "bottom": 11
+          },
+          "constraints": [
+            "pin-left",
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "209px",
+          "height": "16px",
+          "font-family": "CircularStd-Regular",
+          "font-size": "14px",
+          "color": "rgb(2, 8, 40)",
+          "color_hex": "#020828",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "Dropdown field"
+      },
+      {
+        "name": "Buttons/Alt/Dropdown",
+        "type": "group",
+        "visible": true,
+        "position": {
+          "local_x": 258,
+          "local_y": 35,
+          "abs_x": 258,
+          "abs_y": 35,
+          "width": 16,
+          "height": 16,
+          "edge_distances": {
+            "top": 35,
+            "left": 258,
+            "right": 8,
+            "bottom": 11
+          },
+          "constraints": [
+            "pin-right",
+            "fixed-width",
+            "fixed-height"
+          ],
+          "layout": "freeform (absolute)"
+        },
+        "css": {
+          "width": "16px",
+          "height": "16px"
+        },
+        "children": [
+          {
+            "name": "Rectangle",
+            "type": "rectangle",
+            "visible": true,
+            "position": {
+              "local_x": 0,
+              "local_y": 0,
+              "abs_x": 258,
+              "abs_y": 35,
+              "width": 16,
+              "height": 16,
+              "edge_distances": {
+                "top": 0,
+                "left": 0,
+                "right": 0,
+                "bottom": 0
+              }
+            },
+            "css": {
+              "width": "16px",
+              "height": "16px",
+              "opacity": 0,
+              "fills": [
+                {
+                  "background": "rgb(239, 240, 244)",
+                  "background_hex": "#eff0f4",
+                  "fill_type": "solid"
+                }
+              ],
+              "border-radius": "5px"
+            },
+            "children": []
+          },
+          {
+            "name": "Triangle",
+            "type": "triangle",
+            "visible": true,
+            "position": {
+              "local_x": 4,
+              "local_y": 6,
+              "abs_x": 262,
+              "abs_y": 41,
+              "width": 8,
+              "height": 5,
+              "edge_distances": {
+                "top": 6,
+                "left": 4,
+                "right": 4,
+                "bottom": 5
+              }
+            },
+            "css": {
+              "width": "8px",
+              "height": "5px",
+              "transform": "rotate(180deg)",
+              "fills": [
+                {
+                  "background": "rgb(104, 113, 149)",
+                  "background_hex": "#687195",
+                  "fill_type": "solid"
+                }
+              ]
+            },
+            "children": []
+          }
+        ],
+        "sibling_gaps": [
+          {
+            "between": "Rectangle \u2192 Triangle",
+            "vertical_gap": -10,
+            "horizontal_gap": -12
+          }
+        ]
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "AI training model \u2192 Rectangle 7",
+        "vertical_gap": 8,
+        "horizontal_gap": -282
+      },
+      {
+        "between": "Rectangle 7 \u2192 Dropdown field",
+        "vertical_gap": -27,
+        "horizontal_gap": -273.4
+      },
+      {
+        "between": "Dropdown field \u2192 Buttons/Alt/Dropdown",
+        "vertical_gap": -16,
+        "horizontal_gap": 40.4
+      }
+    ]
+  },
+  {
+    "name": "Cursor/Hand/Pointing",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 382,
+      "local_y": 0,
+      "abs_x": 382,
+      "abs_y": 0,
+      "width": 32,
+      "height": 32,
+      "layout": "freeform (absolute)"
+    },
+    "css": {
+      "width": "32px",
+      "height": "32px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "pointing",
+        "type": "group",
+        "visible": true,
+        "position": {
+          "local_x": 9.4,
+          "local_y": 8.4,
+          "abs_x": 391.4,
+          "abs_y": 8.4,
+          "width": 14.4,
+          "height": 15.3,
+          "edge_distances": {
+            "top": 8.4,
+            "left": 9.4,
+            "right": 8.2,
+            "bottom": 8.3
+          },
+          "layout": "freeform (absolute)"
+        },
+        "css": {
+          "width": "14.4px",
+          "height": "15.3px",
+          "box-shadow": "0px 1px 0.8px 0px rgba(0, 0, 0, 0.5)"
+        },
+        "children": [
+          {
+            "name": "Shape",
+            "type": "shapePath",
+            "visible": true,
+            "position": {
+              "local_x": 0,
+              "local_y": 0,
+              "abs_x": 391.4,
+              "abs_y": 8.4,
+              "width": 14.4,
+              "height": 15.3,
+              "edge_distances": {
+                "top": 0,
+                "left": 0,
+                "right": 0,
+                "bottom": 0
+              }
+            },
+            "css": {
+              "width": "14.4px",
+              "height": "15.3px",
+              "fills": [
+                {
+                  "background": "rgb(255, 255, 255)",
+                  "background_hex": "#ffffff",
+                  "fill_type": "solid"
+                }
+              ]
+            },
+            "children": []
+          },
+          {
+            "name": "Shape",
+            "type": "shapePath",
+            "visible": true,
+            "position": {
+              "local_x": 0,
+              "local_y": 0,
+              "abs_x": 391.4,
+              "abs_y": 8.4,
+              "width": 14.4,
+              "height": 15.3,
+              "edge_distances": {
+                "top": 0,
+                "left": 0,
+                "right": 0,
+                "bottom": 0
+              }
+            },
+            "css": {
+              "width": "14.4px",
+              "height": "15.3px",
+              "borders": [
+                {
+                  "border": "0.75px solid rgb(0, 0, 0)",
+                  "border_position": "center",
+                  "border_color_hex": "#000000"
+                }
+              ]
+            },
+            "children": []
+          },
+          {
+            "name": "Shape",
+            "type": "shapePath",
+            "visible": true,
+            "position": {
+              "local_x": 10.6,
+              "local_y": 8.6,
+              "abs_x": 402,
+              "abs_y": 17,
+              "width": 1,
+              "height": 4.2,
+              "edge_distances": {
+                "top": 8.6,
+                "left": 10.6,
+                "right": 2.8,
+                "bottom": 2.5
+              }
+            },
+            "css": {
+              "width": "1px",
+              "height": "4.2px",
+              "fills": [
+                {
+                  "background": "rgb(0, 0, 0)",
+                  "background_hex": "#000000",
+                  "fill_type": "solid"
+                }
+              ]
+            },
+            "children": []
+          },
+          {
+            "name": "Shape",
+            "type": "shapePath",
+            "visible": true,
+            "position": {
+              "local_x": 8.6,
+              "local_y": 8.6,
+              "abs_x": 400,
+              "abs_y": 17,
+              "width": 1,
+              "height": 4.2,
+              "edge_distances": {
+                "top": 8.6,
+                "left": 8.6,
+                "right": 4.8,
+                "bottom": 2.5
+              }
+            },
+            "css": {
+              "width": "1px",
+              "height": "4.2px",
+              "fills": [
+                {
+                  "background": "rgb(0, 0, 0)",
+                  "background_hex": "#000000",
+                  "fill_type": "solid"
+                }
+              ]
+            },
+            "children": []
+          },
+          {
+            "name": "Shape",
+            "type": "shapePath",
+            "visible": true,
+            "position": {
+              "local_x": 6.6,
+              "local_y": 8.6,
+              "abs_x": 398,
+              "abs_y": 17,
+              "width": 1,
+              "height": 4.2,
+              "edge_distances": {
+                "top": 8.6,
+                "left": 6.6,
+                "right": 6.8,
+                "bottom": 2.5
+              }
+            },
+            "css": {
+              "width": "1px",
+              "height": "4.2px",
+              "fills": [
+                {
+                  "background": "rgb(0, 0, 0)",
+                  "background_hex": "#000000",
+                  "fill_type": "solid"
+                }
+              ]
+            },
+            "children": []
+          }
+        ],
+        "sibling_gaps": [
+          {
+            "between": "Shape \u2192 Shape",
+            "vertical_gap": -15.3,
+            "horizontal_gap": -14.4
+          },
+          {
+            "between": "Shape \u2192 Shape",
+            "vertical_gap": -6.7,
+            "horizontal_gap": -3.8
+          },
+          {
+            "between": "Shape \u2192 Shape",
+            "vertical_gap": -4.2,
+            "horizontal_gap": -3
+          },
+          {
+            "between": "Shape \u2192 Shape",
+            "vertical_gap": -4.2,
+            "horizontal_gap": -3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Avatar / Status / Approved",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 514,
+      "local_y": 0,
+      "abs_x": 514,
+      "abs_y": 0,
+      "width": 8,
+      "height": 8,
+      "layout": "freeform (absolute)"
+    },
+    "css": {
+      "width": "8px",
+      "height": "8px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Border",
+        "type": "symbolInstance",
+        "visible": true,
+        "position": {
+          "local_x": -3,
+          "local_y": -3,
+          "abs_x": 511,
+          "abs_y": -3,
+          "width": 14,
+          "height": 14,
+          "edge_distances": {
+            "top": -3,
+            "left": -3,
+            "right": -3,
+            "bottom": -3
+          },
+          "constraints": [
+            "pin-right",
+            "pin-left",
+            "pin-bottom",
+            "pin-top"
+          ]
+        },
+        "css": {
+          "width": "14px",
+          "height": "14px"
+        },
+        "children": []
+      },
+      {
+        "name": "Approved",
+        "type": "oval",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 0,
+          "abs_x": 514,
+          "abs_y": 0,
+          "width": 8,
+          "height": 8,
+          "edge_distances": {
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "constrain_proportions": true
+        },
+        "css": {
+          "width": "8px",
+          "height": "8px",
+          "fills": [
+            {
+              "background": "rgb(62, 219, 138)",
+              "background_hex": "#3edb8a",
+              "fill_type": "solid"
+            }
+          ]
+        },
+        "children": []
+      },
+      {
+        "name": "Path 3",
+        "type": "shapePath",
+        "visible": true,
+        "position": {
+          "local_x": 1.3,
+          "local_y": 2,
+          "abs_x": 515.3,
+          "abs_y": 2,
+          "width": 5.3,
+          "height": 4,
+          "edge_distances": {
+            "top": 2,
+            "left": 1.3,
+            "right": 1.3,
+            "bottom": 2
+          }
+        },
+        "css": {
+          "width": "5.3px",
+          "height": "4px",
+          "fills": [
+            {
+              "background": "rgb(255, 255, 255)",
+              "background_hex": "#ffffff",
+              "fill_type": "solid"
+            }
+          ]
+        },
+        "children": []
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "Border \u2192 Approved",
+        "vertical_gap": -11,
+        "horizontal_gap": -11
+      },
+      {
+        "between": "Approved \u2192 Path 3",
+        "vertical_gap": -6,
+        "horizontal_gap": -6.7
+      }
+    ]
+  },
+  {
+    "name": "Button/Medium/Primary/Default/No-Background",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 622,
+      "local_y": 0,
+      "abs_x": 622,
+      "abs_y": 0,
+      "width": 113,
+      "height": 34,
+      "layout": "auto (inferred)",
+      "layout_axis": "horizontal",
+      "layout_anchor": 1
+    },
+    "css": {
+      "width": "113px",
+      "height": "34px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Rectangle",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 0,
+          "abs_x": 622,
+          "abs_y": 0,
+          "width": 113,
+          "height": 34,
+          "edge_distances": {
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        "css": {
+          "width": "113px",
+          "height": "34px",
+          "opacity": 0.2,
+          "border-radius": "7px"
+        },
+        "children": []
+      },
+      {
+        "name": "SIMPLE BUTTON",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 10,
+          "local_y": 10,
+          "abs_x": 632,
+          "abs_y": 10,
+          "width": 93,
+          "height": 14,
+          "edge_distances": {
+            "top": 10,
+            "left": 10,
+            "right": 10,
+            "bottom": 10
+          },
+          "constraints": [
+            "fixed-width",
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "93px",
+          "height": "14px",
+          "font-family": "CircularStd-Medium",
+          "font-size": "11.25px",
+          "color": "rgb(62, 64, 219)",
+          "color_hex": "#3e40db",
+          "text-align": "center",
+          "letter-spacing": "0.25px"
+        },
+        "children": [],
+        "text_content": "SIMPLE BUTTON"
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "Rectangle \u2192 SIMPLE BUTTON",
+        "vertical_gap": -24,
+        "horizontal_gap": -103
+      }
+    ]
+  },
+  {
+    "name": "Buttons/Secondary/Active/Default/Main",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 835,
+      "local_y": 0,
+      "abs_x": 835,
+      "abs_y": 0,
+      "width": 114,
+      "height": 32,
+      "layout": "auto (inferred)",
+      "layout_axis": "horizontal",
+      "layout_anchor": 1
+    },
+    "css": {
+      "width": "114px",
+      "height": "32px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Rectangle",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 0,
+          "abs_x": 835,
+          "abs_y": 0,
+          "width": 114,
+          "height": 32,
+          "edge_distances": {
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        "css": {
+          "width": "114px",
+          "height": "32px",
+          "fills": [
+            {
+              "background": "rgb(255, 255, 255)",
+              "background_hex": "#ffffff",
+              "fill_type": "solid"
+            }
+          ],
+          "borders": [
+            {
+              "border": "1px solid rgb(255, 255, 255)",
+              "border_position": "inside",
+              "border_color_hex": "#ffffff"
+            }
+          ],
+          "box-shadow": "0px 1px 3px 0px rgb(200, 206, 233)",
+          "border-radius": "7px"
+        },
+        "children": []
+      },
+      {
+        "name": "Action button",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 8,
+          "local_y": 6.5,
+          "abs_x": 843,
+          "abs_y": 6.5,
+          "width": 98,
+          "height": 19,
+          "edge_distances": {
+            "top": 6.5,
+            "left": 8,
+            "right": 8,
+            "bottom": 6.5
+          },
+          "constraints": [
+            "fixed-width",
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "98px",
+          "height": "19px",
+          "font-family": "CircularStd-Book",
+          "font-size": "15px",
+          "color": "rgb(46, 47, 88)",
+          "color_hex": "#2e2f58",
+          "text-align": "left",
+          "letter-spacing": "0.3333333333333334px"
+        },
+        "children": [],
+        "text_content": "Action button"
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "Rectangle \u2192 Action button",
+        "vertical_gap": -25.5,
+        "horizontal_gap": -106
+      }
+    ]
+  },
+  {
+    "name": "Buttons/Alt/Tooltip Dismiss",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 1049,
+      "local_y": 0,
+      "abs_x": 1049,
+      "abs_y": 0,
+      "width": 24,
+      "height": 24,
+      "layout": "auto (inferred)",
+      "layout_axis": "horizontal",
+      "layout_anchor": 1
+    },
+    "css": {
+      "width": "24px",
+      "height": "24px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Rectangle",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 0,
+          "abs_x": 1049,
+          "abs_y": 0,
+          "width": 24,
+          "height": 24,
+          "edge_distances": {
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        "css": {
+          "width": "24px",
+          "height": "24px",
+          "fills": [
+            {
+              "background": "rgb(239, 240, 244)",
+              "background_hex": "#eff0f4",
+              "fill_type": "solid"
+            }
+          ],
+          "border-radius": "5px"
+        },
+        "children": []
+      },
+      {
+        "name": "2d/Line/Close",
+        "type": "symbolInstance",
+        "visible": true,
+        "position": {
+          "local_x": 4,
+          "local_y": 4.5,
+          "abs_x": 1053,
+          "abs_y": 4.5,
+          "width": 16,
+          "height": 16,
+          "edge_distances": {
+            "top": 4.5,
+            "left": 4,
+            "right": 4,
+            "bottom": 3.5
+          },
+          "constrain_proportions": true
+        },
+        "css": {
+          "width": "16px",
+          "height": "16px"
+        },
+        "children": [],
+        "overrides": [
+          {
+            "name": "6C663EBB-5144-41FF-ACA5-1B0E37392459_fillColor",
+            "value": "{'_class': 'color', 'alpha': 1, 'blue': 0.588235294117647, 'green': 0.443137254901961, 'red': 0.407843137254902, 'swatchID': '57ED3253-6621-4B9C-8F6B-D98546034A02'}"
+          }
+        ]
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "Rectangle \u2192 2d/Line/Close",
+        "vertical_gap": -19.5,
+        "horizontal_gap": -20
+      }
+    ]
+  },
+  {
+    "name": "Buttons/Primary/Active/Default/Main",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 1173,
+      "local_y": 0,
+      "abs_x": 1173,
+      "abs_y": 0,
+      "width": 110,
+      "height": 32,
+      "layout": "auto (inferred)",
+      "layout_axis": "horizontal",
+      "layout_anchor": 1
+    },
+    "css": {
+      "width": "110px",
+      "height": "32px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Rectangle",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 0,
+          "abs_x": 1173,
+          "abs_y": 0,
+          "width": 110,
+          "height": 32,
+          "edge_distances": {
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        "css": {
+          "width": "110px",
+          "height": "32px",
+          "fills": [
+            {
+              "background": "rgb(86, 88, 255)",
+              "background_hex": "#5658ff",
+              "fill_type": "solid"
+            }
+          ],
+          "borders": [
+            {
+              "border": "1px solid rgb(86, 88, 255)",
+              "border_position": "inside",
+              "border_color_hex": "#5658ff"
+            }
+          ],
+          "box-shadow": "0px 1px 3px 0px rgb(200, 206, 233)",
+          "border-radius": "7px"
+        },
+        "children": []
+      },
+      {
+        "name": "Action button",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 8,
+          "local_y": 6.5,
+          "abs_x": 1181,
+          "abs_y": 6.5,
+          "width": 94,
+          "height": 19,
+          "edge_distances": {
+            "top": 6.5,
+            "left": 8,
+            "right": 8,
+            "bottom": 6.5
+          },
+          "constraints": [
+            "fixed-width",
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "94px",
+          "height": "19px",
+          "font-family": "CircularStd-Book",
+          "font-size": "15px",
+          "color": "rgb(255, 255, 255)",
+          "color_hex": "#ffffff",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "Action button"
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "Rectangle \u2192 Action button",
+        "vertical_gap": -25.5,
+        "horizontal_gap": -102
+      }
+    ]
+  },
+  {
+    "name": "Dropdown/Simple",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 1383,
+      "local_y": 0,
+      "abs_x": 1383,
+      "abs_y": 0,
+      "width": 200,
+      "height": 136,
+      "layout": "auto (inferred)",
+      "layout_axis": "horizontal",
+      "layout_anchor": 0
+    },
+    "css": {
+      "width": "200px",
+      "height": "136px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Rectangle",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 0,
+          "abs_x": 1383,
+          "abs_y": 0,
+          "width": 200,
+          "height": 136,
+          "edge_distances": {
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        "css": {
+          "width": "200px",
+          "height": "136px",
+          "fills": [
+            {
+              "background": "rgb(255, 255, 255)",
+              "background_hex": "#ffffff",
+              "fill_type": "solid"
+            }
+          ],
+          "borders": [
+            {
+              "border": "1px solid rgba(104, 113, 149, 0.1)",
+              "border_position": "inside",
+              "border_color_hex": "#68719519"
+            }
+          ],
+          "box-shadow": "0px 4.5px 5px -1px rgb(216, 220, 234), 0px 2.5px 3px -1.5px rgb(199, 207, 233)",
+          "border-radius": "5px"
+        },
+        "children": []
+      },
+      {
+        "name": "Rectangle 2",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 12,
+          "abs_x": 1383,
+          "abs_y": 12,
+          "width": 200,
+          "height": 28,
+          "edge_distances": {
+            "top": 12,
+            "left": 0,
+            "right": 0,
+            "bottom": 96
+          }
+        },
+        "css": {
+          "width": "200px",
+          "height": "28px",
+          "opacity": 0,
+          "fills": [
+            {
+              "background": "rgb(241, 243, 248)",
+              "background_hex": "#f1f3f8",
+              "fill_type": "solid"
+            }
+          ]
+        },
+        "children": []
+      },
+      {
+        "name": "Rectangle 2",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 68,
+          "abs_x": 1383,
+          "abs_y": 68,
+          "width": 200,
+          "height": 28,
+          "edge_distances": {
+            "top": 68,
+            "left": 0,
+            "right": 0,
+            "bottom": 40
+          }
+        },
+        "css": {
+          "width": "200px",
+          "height": "28px",
+          "opacity": 0,
+          "fills": [
+            {
+              "background": "rgb(241, 243, 248)",
+              "background_hex": "#f1f3f8",
+              "fill_type": "solid"
+            }
+          ]
+        },
+        "children": []
+      },
+      {
+        "name": "Rectangle 2",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 96,
+          "abs_x": 1383,
+          "abs_y": 96,
+          "width": 200,
+          "height": 28,
+          "edge_distances": {
+            "top": 96,
+            "left": 0,
+            "right": 0,
+            "bottom": 12
+          }
+        },
+        "css": {
+          "width": "200px",
+          "height": "28px",
+          "opacity": 0,
+          "fills": [
+            {
+              "background": "rgb(241, 243, 248)",
+              "background_hex": "#f1f3f8",
+              "fill_type": "solid"
+            }
+          ]
+        },
+        "children": []
+      },
+      {
+        "name": "Rectangle 2",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 40,
+          "abs_x": 1383,
+          "abs_y": 40,
+          "width": 200,
+          "height": 28,
+          "edge_distances": {
+            "top": 40,
+            "left": 0,
+            "right": 0,
+            "bottom": 68
+          }
+        },
+        "css": {
+          "width": "200px",
+          "height": "28px",
+          "opacity": 0,
+          "fills": [
+            {
+              "background": "rgb(241, 243, 248)",
+              "background_hex": "#f1f3f8",
+              "fill_type": "solid"
+            }
+          ]
+        },
+        "children": []
+      },
+      {
+        "name": "Circular",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 12,
+          "local_y": 17,
+          "abs_x": 1395,
+          "abs_y": 17,
+          "width": 150,
+          "height": 18,
+          "edge_distances": {
+            "top": 17,
+            "left": 12,
+            "right": 38,
+            "bottom": 101
+          },
+          "constraints": [
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "150px",
+          "height": "18px",
+          "font-family": "CircularStd-Book",
+          "font-size": "14px",
+          "color": "rgb(46, 47, 88)",
+          "color_hex": "#2e2f58",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "Circular"
+      },
+      {
+        "name": "Times New Roman",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 12,
+          "local_y": 73,
+          "abs_x": 1395,
+          "abs_y": 73,
+          "width": 150,
+          "height": 18,
+          "edge_distances": {
+            "top": 73,
+            "left": 12,
+            "right": 38,
+            "bottom": 45
+          },
+          "constraints": [
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "150px",
+          "height": "18px",
+          "font-family": "CircularStd-Book",
+          "font-size": "14px",
+          "color": "rgb(46, 47, 88)",
+          "color_hex": "#2e2f58",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "Times New Roman"
+      },
+      {
+        "name": "Space Mono",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 12,
+          "local_y": 101,
+          "abs_x": 1395,
+          "abs_y": 101,
+          "width": 150,
+          "height": 18,
+          "edge_distances": {
+            "top": 101,
+            "left": 12,
+            "right": 38,
+            "bottom": 17
+          },
+          "constraints": [
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "150px",
+          "height": "18px",
+          "font-family": "CircularStd-Book",
+          "font-size": "14px",
+          "color": "rgb(46, 47, 88)",
+          "color_hex": "#2e2f58",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "Space Mono"
+      },
+      {
+        "name": "Nunito",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 12,
+          "local_y": 45,
+          "abs_x": 1395,
+          "abs_y": 45,
+          "width": 150,
+          "height": 18,
+          "edge_distances": {
+            "top": 45,
+            "left": 12,
+            "right": 38,
+            "bottom": 73
+          },
+          "constraints": [
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "150px",
+          "height": "18px",
+          "font-family": "CircularStd-Book",
+          "font-size": "14px",
+          "color": "rgb(46, 47, 88)",
+          "color_hex": "#2e2f58",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "Nunito"
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "Rectangle \u2192 Rectangle 2",
+        "vertical_gap": -124,
+        "horizontal_gap": -200
+      },
+      {
+        "between": "Rectangle 2 \u2192 Rectangle 2",
+        "vertical_gap": 28,
+        "horizontal_gap": -200
+      },
+      {
+        "between": "Rectangle 2 \u2192 Rectangle 2",
+        "vertical_gap": 0,
+        "horizontal_gap": -200
+      },
+      {
+        "between": "Rectangle 2 \u2192 Rectangle 2",
+        "vertical_gap": -84,
+        "horizontal_gap": -200
+      },
+      {
+        "between": "Rectangle 2 \u2192 Circular",
+        "vertical_gap": -51,
+        "horizontal_gap": -188
+      },
+      {
+        "between": "Circular \u2192 Times New Roman",
+        "vertical_gap": 38,
+        "horizontal_gap": -150
+      },
+      {
+        "between": "Times New Roman \u2192 Space Mono",
+        "vertical_gap": 10,
+        "horizontal_gap": -150
+      },
+      {
+        "between": "Space Mono \u2192 Nunito",
+        "vertical_gap": -74,
+        "horizontal_gap": -150
+      }
+    ]
+  },
+  {
+    "name": "Table/Header/3",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 1683,
+      "local_y": 0,
+      "abs_x": 1683,
+      "abs_y": 0,
+      "width": 577,
+      "height": 34,
+      "layout": "auto (inferred)",
+      "layout_axis": "horizontal",
+      "layout_anchor": 0
+    },
+    "css": {
+      "width": "577px",
+      "height": "34px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Contacts",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": -2,
+          "abs_x": 1683,
+          "abs_y": -2,
+          "width": 100,
+          "height": 34,
+          "edge_distances": {
+            "top": -2,
+            "left": 0,
+            "right": 477,
+            "bottom": 2
+          },
+          "constraints": [
+            "fixed-width",
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "100px",
+          "height": "34px",
+          "font-family": "CircularStd-Medium",
+          "font-size": "24px",
+          "color": "rgb(3, 8, 40)",
+          "color_hex": "#030828",
+          "text-align": "left",
+          "line-height": "34px"
+        },
+        "children": [],
+        "text_content": "Contacts"
+      },
+      {
+        "name": "10 contacts",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 121,
+          "local_y": 8,
+          "abs_x": 1804,
+          "abs_y": 8,
+          "width": 72,
+          "height": 18,
+          "edge_distances": {
+            "top": 8,
+            "left": 121,
+            "right": 384,
+            "bottom": 8
+          },
+          "constraints": [
+            "fixed-width",
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "72px",
+          "height": "18px",
+          "font-family": "CircularStd-Book",
+          "font-size": "14px",
+          "color": "rgb(103, 112, 149)",
+          "color_hex": "#677095",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "10 contacts"
+      },
+      {
+        "name": "OPTION 1",
+        "type": "text",
+        "visible": true,
+        "position": {
+          "local_x": 188,
+          "local_y": 11,
+          "abs_x": 1871,
+          "abs_y": 11,
+          "width": 56,
+          "height": 16,
+          "edge_distances": {
+            "top": 11,
+            "left": 188,
+            "right": 333,
+            "bottom": 7
+          },
+          "constraints": [
+            "fixed-height"
+          ]
+        },
+        "css": {
+          "width": "56px",
+          "height": "16px",
+          "font-family": "Nunito-Light",
+          "font-size": "7.5px",
+          "color": "rgb(255, 255, 255)",
+          "color_hex": "#ffffff",
+          "text-align": "left"
+        },
+        "children": [],
+        "text_content": "ADD NEW DEPLOYMENT"
+      },
+      {
+        "name": "Line 4",
+        "type": "shapePath",
+        "visible": true,
+        "position": {
+          "local_x": 110,
+          "local_y": 10,
+          "abs_x": 1793,
+          "abs_y": 10,
+          "width": 1,
+          "height": 17,
+          "edge_distances": {
+            "top": 10,
+            "left": 110,
+            "right": 466,
+            "bottom": 7
+          }
+        },
+        "css": {
+          "width": "1px",
+          "height": "17px",
+          "borders": [
+            {
+              "border": "1px solid rgb(3, 8, 40)",
+              "border_position": "center",
+              "border_color_hex": "#030828"
+            }
+          ]
+        },
+        "children": []
+      },
+      {
+        "name": "Button/Medium/Primary/Default/No-Background",
+        "type": "symbolInstance",
+        "visible": true,
+        "position": {
+          "local_x": 218,
+          "local_y": 1,
+          "abs_x": 1901,
+          "abs_y": 1,
+          "width": 113,
+          "height": 34,
+          "edge_distances": {
+            "top": 1,
+            "left": 218,
+            "right": 246,
+            "bottom": -1
+          }
+        },
+        "css": {
+          "width": "113px",
+          "height": "34px"
+        },
+        "children": []
+      },
+      {
+        "name": "Button/Medium/Primary/Default/No-Background",
+        "type": "symbolInstance",
+        "visible": true,
+        "position": {
+          "local_x": 341,
+          "local_y": 1,
+          "abs_x": 2024,
+          "abs_y": 1,
+          "width": 113,
+          "height": 34,
+          "edge_distances": {
+            "top": 1,
+            "left": 341,
+            "right": 123,
+            "bottom": -1
+          }
+        },
+        "css": {
+          "width": "113px",
+          "height": "34px"
+        },
+        "children": []
+      },
+      {
+        "name": "Button/Medium/Primary/Default/No-Background",
+        "type": "symbolInstance",
+        "visible": true,
+        "position": {
+          "local_x": 464,
+          "local_y": 1,
+          "abs_x": 2147,
+          "abs_y": 1,
+          "width": 113,
+          "height": 34,
+          "edge_distances": {
+            "top": 1,
+            "left": 464,
+            "right": 0,
+            "bottom": -1
+          }
+        },
+        "css": {
+          "width": "113px",
+          "height": "34px"
+        },
+        "children": []
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "Contacts \u2192 10 contacts",
+        "vertical_gap": -24,
+        "horizontal_gap": 21
+      },
+      {
+        "between": "10 contacts \u2192 OPTION 1",
+        "vertical_gap": -15,
+        "horizontal_gap": -5
+      },
+      {
+        "between": "OPTION 1 \u2192 Line 4",
+        "vertical_gap": -17,
+        "horizontal_gap": -134
+      },
+      {
+        "between": "Line 4 \u2192 Button/Medium/Primary/Default/No-Background",
+        "vertical_gap": -26,
+        "horizontal_gap": 107
+      },
+      {
+        "between": "Button/Medium/Primary/Default/No-Background \u2192 Button/Medium/Primary/Default/No-Background",
+        "vertical_gap": -34,
+        "horizontal_gap": 10
+      },
+      {
+        "between": "Button/Medium/Primary/Default/No-Background \u2192 Button/Medium/Primary/Default/No-Background",
+        "vertical_gap": -34,
+        "horizontal_gap": 10
+      }
+    ]
+  },
+  {
+    "name": "Avatar / Border / White",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 2360,
+      "local_y": 0,
+      "abs_x": 2360,
+      "abs_y": 0,
+      "width": 102,
+      "height": 102,
+      "layout": "freeform (absolute)"
+    },
+    "css": {
+      "width": "102px",
+      "height": "102px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Oval",
+        "type": "oval",
+        "visible": true,
+        "position": {
+          "local_x": 3,
+          "local_y": 3,
+          "abs_x": 2363,
+          "abs_y": 3,
+          "width": 96,
+          "height": 96,
+          "edge_distances": {
+            "top": 3,
+            "left": 3,
+            "right": 3,
+            "bottom": 3
+          },
+          "constraints": [
+            "pin-right",
+            "pin-left",
+            "pin-bottom",
+            "pin-top"
+          ],
+          "constrain_proportions": true
+        },
+        "css": {
+          "width": "96px",
+          "height": "96px",
+          "borders": [
+            {
+              "border": "2px solid rgb(255, 255, 255)",
+              "border_position": "outside",
+              "border_color_hex": "#ffffff"
+            }
+          ]
+        },
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "Buttons/Alt/Icon Subtle/Hover",
+    "type": "symbolMaster",
+    "visible": true,
+    "position": {
+      "local_x": 1049,
+      "local_y": 124,
+      "abs_x": 1049,
+      "abs_y": 124,
+      "width": 24,
+      "height": 24,
+      "layout": "auto (inferred)",
+      "layout_axis": "horizontal",
+      "layout_anchor": 1
+    },
+    "css": {
+      "width": "24px",
+      "height": "24px",
+      "fills": [
+        {
+          "background": "rgb(255, 255, 255)",
+          "background_hex": "#ffffff",
+          "fill_type": "solid"
+        }
+      ]
+    },
+    "children": [
+      {
+        "name": "Rectangle",
+        "type": "rectangle",
+        "visible": true,
+        "position": {
+          "local_x": 0,
+          "local_y": 0,
+          "abs_x": 1049,
+          "abs_y": 124,
+          "width": 24,
+          "height": 24,
+          "edge_distances": {
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        },
+        "css": {
+          "width": "24px",
+          "height": "24px",
+          "fills": [
+            {
+              "background": "rgb(240, 242, 247)",
+              "background_hex": "#f0f2f7",
+              "fill_type": "solid"
+            }
+          ],
+          "border-radius": "5px"
+        },
+        "children": []
+      },
+      {
+        "name": "Group",
+        "type": "group",
+        "visible": true,
+        "position": {
+          "local_x": 6,
+          "local_y": 12,
+          "abs_x": 1055,
+          "abs_y": 136,
+          "width": 12,
+          "height": 1.5,
+          "edge_distances": {
+            "top": 12,
+            "left": 6,
+            "right": 6,
+            "bottom": 10.5
+          },
+          "constrain_proportions": true,
+          "layout": "freeform (absolute)"
+        },
+        "css": {
+          "width": "12px",
+          "height": "1.5px",
+          "fills": [
+            {
+              "background": "rgb(104, 113, 149)",
+              "background_hex": "#687195",
+              "fill_type": "solid"
+            }
+          ]
+        },
+        "children": [
+          {
+            "name": "Oval",
+            "type": "oval",
+            "visible": true,
+            "position": {
+              "local_x": 0,
+              "local_y": 0,
+              "abs_x": 1055,
+              "abs_y": 136,
+              "width": 1.5,
+              "height": 1.5,
+              "edge_distances": {
+                "top": 0,
+                "left": 0,
+                "right": 10.5,
+                "bottom": 0
+              }
+            },
+            "css": {
+              "width": "1.5px",
+              "height": "1.5px",
+              "fills": [
+                {
+                  "background": "rgb(46, 47, 88)",
+                  "background_hex": "#2e2f58",
+                  "fill_type": "solid"
+                }
+              ],
+              "borders": [
+                {
+                  "border": "1.4px solid rgb(46, 47, 88)",
+                  "border_position": "center",
+                  "border_color_hex": "#2e2f58"
+                }
+              ]
+            },
+            "children": []
+          },
+          {
+            "name": "Oval",
+            "type": "oval",
+            "visible": true,
+            "position": {
+              "local_x": 5.2,
+              "local_y": 0,
+              "abs_x": 1060.2,
+              "abs_y": 136,
+              "width": 1.5,
+              "height": 1.5,
+              "edge_distances": {
+                "top": 0,
+                "left": 5.2,
+                "right": 5.2,
+                "bottom": 0
+              }
+            },
+            "css": {
+              "width": "1.5px",
+              "height": "1.5px",
+              "fills": [
+                {
+                  "background": "rgb(46, 47, 88)",
+                  "background_hex": "#2e2f58",
+                  "fill_type": "solid"
+                }
+              ],
+              "borders": [
+                {
+                  "border": "1.4px solid rgb(46, 47, 88)",
+                  "border_position": "center",
+                  "border_color_hex": "#2e2f58"
+                }
+              ]
+            },
+            "children": []
+          },
+          {
+            "name": "Oval",
+            "type": "oval",
+            "visible": true,
+            "position": {
+              "local_x": 10.5,
+              "local_y": 0,
+              "abs_x": 1065.5,
+              "abs_y": 136,
+              "width": 1.5,
+              "height": 1.5,
+              "edge_distances": {
+                "top": 0,
+                "left": 10.5,
+                "right": 0,
+                "bottom": 0
+              }
+            },
+            "css": {
+              "width": "1.5px",
+              "height": "1.5px",
+              "fills": [
+                {
+                  "background": "rgb(46, 47, 88)",
+                  "background_hex": "#2e2f58",
+                  "fill_type": "solid"
+                }
+              ],
+              "borders": [
+                {
+                  "border": "1.4px solid rgb(46, 47, 88)",
+                  "border_position": "center",
+                  "border_color_hex": "#2e2f58"
+                }
+              ]
+            },
+            "children": []
+          }
+        ],
+        "sibling_gaps": [
+          {
+            "between": "Oval \u2192 Oval",
+            "vertical_gap": -1.5,
+            "horizontal_gap": 3.8
+          },
+          {
+            "between": "Oval \u2192 Oval",
+            "vertical_gap": -1.5,
+            "horizontal_gap": 3.8
+          }
+        ]
+      }
+    ],
+    "sibling_gaps": [
+      {
+        "between": "Rectangle \u2192 Group",
+        "vertical_gap": -12,
+        "horizontal_gap": -18
+      }
+    ]
+  }
+]

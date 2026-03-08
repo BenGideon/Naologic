@@ -1,0 +1,44 @@
+// Default: tooltip (26px) + 4px gap sits above the button.
+// Button is vertically centered in the 48px row: (48 - 38) / 2 = 5px from row top.
+// So host starts at: 5px - 26px - 4px = -25px (tooltip overflows above the row).
+:host {
+  position: absolute;
+  top: -25px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  pointer-events: none;
+  z-index: 6;
+}
+
+// First row: tooltip can't overflow above (sticky header is there).
+// Flip to column-reverse so button stays centered and tooltip drops below.
+:host.first-row {
+  top: 5px;
+  flex-direction: column-reverse;
+}
+
+.add-wo-tooltip {
+  width: 130px;
+  height: 26px;
+  box-shadow: 0 2px 4px -2px var(--color-shadow-soft),
+    0 0 16px -8px rgba(230, 235, 240, 1);
+  border-radius: 8px;
+  background-color: rgba(104, 113, 150, 1);
+  color:rgba(249, 250, 255, 1);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-sm);
+  padding: 4px 8px;
+}
+
+.add-wo-btn {
+  width: 113px;
+  height: 38px;
+  border: 1px solid rgba(195, 199, 255, 1);
+  border-radius: 8px;
+  background-color: rgba(101, 112, 255, 0.1);
+  cursor: pointer;
+  pointer-events: all;
+}

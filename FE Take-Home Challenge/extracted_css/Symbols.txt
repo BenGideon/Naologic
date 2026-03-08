@@ -1,0 +1,533 @@
+PAGE: Symbols
+================================================================================
+
+── Controls/Text Field/Dropdown (symbolMaster)
+   ┌ local:  left=0  top=0
+   │ size:   282 × 62
+   │ layout: auto (inferred) (horizontal)
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── AI training model (text)
+     ┌ local:  left=0  top=0
+     │ size:   282 × 16
+     │ abs:    left=0  top=0
+     │ edges→parent:  top=0  right=0  bottom=46  left=0
+     │ constraints: fixed-height
+     └─
+     font-family: CircularStd-Regular
+     font-size: 14px
+     color: rgb(103, 112, 149)
+     color_hex: #677095
+     text-align: left
+     text: "AI training model"
+     ↕ v-gap=8px | h-gap=-282px  (AI training model → Rectangle 7)
+  ── Rectangle 7 (rectangle)
+     ┌ local:  left=0  top=24
+     │ size:   282 × 38
+     │ abs:    left=0  top=24
+     │ edges→parent:  top=24  right=0  bottom=0  left=0
+     │ constraints: pin-right, pin-left
+     └─
+     background: rgb(255, 255, 255) (#ffffff)
+     border: 1px solid rgb(216, 220, 234)  [inside]
+     border-radius: 5px
+     box-shadow: 0px 1px 0.5px -1px rgb(216, 220, 234), 0px 1.5px 3px -1.5px rgb(199, 207, 233)
+     ↕ v-gap=-27px | h-gap=-273.4px  (Rectangle 7 → Dropdown field)
+  ── Dropdown field (text)
+     ┌ local:  left=8.6  top=35
+     │ size:   209 × 16
+     │ abs:    left=8.6  top=35
+     │ edges→parent:  top=35  right=64.4  bottom=11  left=8.6
+     │ constraints: pin-left, fixed-height
+     └─
+     font-family: CircularStd-Regular
+     font-size: 14px
+     color: rgb(2, 8, 40)
+     color_hex: #020828
+     text-align: left
+     text: "Dropdown field"
+     ↕ v-gap=-16px | h-gap=40.4px  (Dropdown field → Buttons/Alt/Dropdown)
+  ── Buttons/Alt/Dropdown (group)
+     ┌ local:  left=258  top=35
+     │ size:   16 × 16
+     │ abs:    left=258  top=35
+     │ edges→parent:  top=35  right=8  bottom=11  left=258
+     │ constraints: pin-right, fixed-width, fixed-height
+     │ layout: freeform (absolute) ()
+     └─
+    ── Rectangle (rectangle)
+       ┌ local:  left=0  top=0
+       │ size:   16 × 16
+       │ abs:    left=258  top=35
+       │ edges→parent:  top=0  right=0  bottom=0  left=0
+       └─
+       opacity: 0
+       background: rgb(239, 240, 244) (#eff0f4)
+       border-radius: 5px
+       ↕ v-gap=-10px | h-gap=-12px  (Rectangle → Triangle)
+    ── Triangle (triangle)
+       ┌ local:  left=4  top=6
+       │ size:   8 × 5
+       │ abs:    left=262  top=41
+       │ edges→parent:  top=6  right=4  bottom=5  left=4
+       └─
+       transform: rotate(180deg)
+       background: rgb(104, 113, 149) (#687195)
+
+── Cursor/Hand/Pointing (symbolMaster)
+   ┌ local:  left=382  top=0
+   │ size:   32 × 32
+   │ layout: freeform (absolute) ()
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── pointing (group)
+     ┌ local:  left=9.4  top=8.4
+     │ size:   14.4 × 15.3
+     │ abs:    left=9.4  top=8.4
+     │ edges→parent:  top=8.4  right=8.2  bottom=8.3  left=9.4
+     │ layout: freeform (absolute) ()
+     └─
+     box-shadow: 0px 1px 0.8px 0px rgba(0, 0, 0, 0.5)
+    ── Shape (shapePath)
+       ┌ local:  left=0  top=0
+       │ size:   14.4 × 15.3
+       │ abs:    left=9.4  top=8.4
+       │ edges→parent:  top=0  right=0  bottom=0  left=0
+       └─
+       background: rgb(255, 255, 255) (#ffffff)
+       ↕ v-gap=-15.3px | h-gap=-14.4px  (Shape → Shape)
+    ── Shape (shapePath)
+       ┌ local:  left=0  top=0
+       │ size:   14.4 × 15.3
+       │ abs:    left=9.4  top=8.4
+       │ edges→parent:  top=0  right=0  bottom=0  left=0
+       └─
+       border: 0.75px solid rgb(0, 0, 0)  [center]
+       ↕ v-gap=-6.7px | h-gap=-3.8px  (Shape → Shape)
+    ── Shape (shapePath)
+       ┌ local:  left=10.6  top=8.6
+       │ size:   1 × 4.2
+       │ abs:    left=20  top=17
+       │ edges→parent:  top=8.6  right=2.8  bottom=2.5  left=10.6
+       └─
+       background: rgb(0, 0, 0) (#000000)
+       ↕ v-gap=-4.2px | h-gap=-3px  (Shape → Shape)
+    ── Shape (shapePath)
+       ┌ local:  left=8.6  top=8.6
+       │ size:   1 × 4.2
+       │ abs:    left=18  top=17
+       │ edges→parent:  top=8.6  right=4.8  bottom=2.5  left=8.6
+       └─
+       background: rgb(0, 0, 0) (#000000)
+       ↕ v-gap=-4.2px | h-gap=-3px  (Shape → Shape)
+    ── Shape (shapePath)
+       ┌ local:  left=6.6  top=8.6
+       │ size:   1 × 4.2
+       │ abs:    left=16  top=17
+       │ edges→parent:  top=8.6  right=6.8  bottom=2.5  left=6.6
+       └─
+       background: rgb(0, 0, 0) (#000000)
+
+── Avatar / Status / Approved (symbolMaster)
+   ┌ local:  left=514  top=0
+   │ size:   8 × 8
+   │ layout: freeform (absolute) ()
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Border (symbolInstance)
+     ┌ local:  left=-3  top=-3
+     │ size:   14 × 14
+     │ abs:    left=-3  top=-3
+     │ edges→parent:  top=-3  right=-3  bottom=-3  left=-3
+     │ constraints: pin-right, pin-left, pin-bottom, pin-top
+     └─
+     ↕ v-gap=-11px | h-gap=-11px  (Border → Approved)
+  ── Approved (oval)
+     ┌ local:  left=0  top=0
+     │ size:   8 × 8
+     │ abs:    left=0  top=0
+     │ edges→parent:  top=0  right=0  bottom=0  left=0
+     │ aspect-ratio: locked
+     └─
+     background: rgb(62, 219, 138) (#3edb8a)
+     ↕ v-gap=-6px | h-gap=-6.7px  (Approved → Path 3)
+  ── Path 3 (shapePath)
+     ┌ local:  left=1.3  top=2
+     │ size:   5.3 × 4
+     │ abs:    left=1.3  top=2
+     │ edges→parent:  top=2  right=1.3  bottom=2  left=1.3
+     └─
+     background: rgb(255, 255, 255) (#ffffff)
+
+── Button/Medium/Primary/Default/No-Background (symbolMaster)
+   ┌ local:  left=622  top=0
+   │ size:   113 × 34
+   │ layout: auto (inferred) (horizontal)
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Rectangle (rectangle)
+     ┌ local:  left=0  top=0
+     │ size:   113 × 34
+     │ abs:    left=0  top=0
+     │ edges→parent:  top=0  right=0  bottom=0  left=0
+     └─
+     opacity: 0.2
+     border-radius: 7px
+     ↕ v-gap=-24px | h-gap=-103px  (Rectangle → SIMPLE BUTTON)
+  ── SIMPLE BUTTON (text)
+     ┌ local:  left=10  top=10
+     │ size:   93 × 14
+     │ abs:    left=10  top=10
+     │ edges→parent:  top=10  right=10  bottom=10  left=10
+     │ constraints: fixed-width, fixed-height
+     └─
+     font-family: CircularStd-Medium
+     font-size: 11.25px
+     color: rgb(62, 64, 219)
+     color_hex: #3e40db
+     text-align: center
+     letter-spacing: 0.25px
+     text: "SIMPLE BUTTON"
+
+── Buttons/Secondary/Active/Default/Main (symbolMaster)
+   ┌ local:  left=835  top=0
+   │ size:   114 × 32
+   │ layout: auto (inferred) (horizontal)
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Rectangle (rectangle)
+     ┌ local:  left=0  top=0
+     │ size:   114 × 32
+     │ abs:    left=0  top=0
+     │ edges→parent:  top=0  right=0  bottom=0  left=0
+     └─
+     background: rgb(255, 255, 255) (#ffffff)
+     border: 1px solid rgb(255, 255, 255)  [inside]
+     border-radius: 7px
+     box-shadow: 0px 1px 3px 0px rgb(200, 206, 233)
+     ↕ v-gap=-25.5px | h-gap=-106px  (Rectangle → Action button)
+  ── Action button (text)
+     ┌ local:  left=8  top=6.5
+     │ size:   98 × 19
+     │ abs:    left=8  top=6.5
+     │ edges→parent:  top=6.5  right=8  bottom=6.5  left=8
+     │ constraints: fixed-width, fixed-height
+     └─
+     font-family: CircularStd-Book
+     font-size: 15px
+     color: rgb(46, 47, 88)
+     color_hex: #2e2f58
+     text-align: left
+     letter-spacing: 0.3333333333333334px
+     text: "Action button"
+
+── Buttons/Alt/Tooltip Dismiss (symbolMaster)
+   ┌ local:  left=1049  top=0
+   │ size:   24 × 24
+   │ layout: auto (inferred) (horizontal)
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Rectangle (rectangle)
+     ┌ local:  left=0  top=0
+     │ size:   24 × 24
+     │ abs:    left=0  top=0
+     │ edges→parent:  top=0  right=0  bottom=0  left=0
+     └─
+     background: rgb(239, 240, 244) (#eff0f4)
+     border-radius: 5px
+     ↕ v-gap=-19.5px | h-gap=-20px  (Rectangle → 2d/Line/Close)
+  ── 2d/Line/Close (symbolInstance)
+     ┌ local:  left=4  top=4.5
+     │ size:   16 × 16
+     │ abs:    left=4  top=4.5
+     │ edges→parent:  top=4.5  right=4  bottom=3.5  left=4
+     │ aspect-ratio: locked
+     └─
+     overrides:
+       - 6C663EBB-5144-41FF-ACA5-1B0E37392459_fillColor: {'_class': 'color', 'alpha': 1, 'blue': 0.588235294117647, 'green': 0.443137254901961, 'red': 0.407843137254902, 'swatchID': '57ED3253-6621-4B9C-8F6B-D98546034A02'}
+
+── Buttons/Primary/Active/Default/Main (symbolMaster)
+   ┌ local:  left=1173  top=0
+   │ size:   110 × 32
+   │ layout: auto (inferred) (horizontal)
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Rectangle (rectangle)
+     ┌ local:  left=0  top=0
+     │ size:   110 × 32
+     │ abs:    left=0  top=0
+     │ edges→parent:  top=0  right=0  bottom=0  left=0
+     └─
+     background: rgb(86, 88, 255) (#5658ff)
+     border: 1px solid rgb(86, 88, 255)  [inside]
+     border-radius: 7px
+     box-shadow: 0px 1px 3px 0px rgb(200, 206, 233)
+     ↕ v-gap=-25.5px | h-gap=-102px  (Rectangle → Action button)
+  ── Action button (text)
+     ┌ local:  left=8  top=6.5
+     │ size:   94 × 19
+     │ abs:    left=8  top=6.5
+     │ edges→parent:  top=6.5  right=8  bottom=6.5  left=8
+     │ constraints: fixed-width, fixed-height
+     └─
+     font-family: CircularStd-Book
+     font-size: 15px
+     color: rgb(255, 255, 255)
+     color_hex: #ffffff
+     text-align: left
+     text: "Action button"
+
+── Dropdown/Simple (symbolMaster)
+   ┌ local:  left=1383  top=0
+   │ size:   200 × 136
+   │ layout: auto (inferred) (horizontal)
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Rectangle (rectangle)
+     ┌ local:  left=0  top=0
+     │ size:   200 × 136
+     │ abs:    left=0  top=0
+     │ edges→parent:  top=0  right=0  bottom=0  left=0
+     └─
+     background: rgb(255, 255, 255) (#ffffff)
+     border: 1px solid rgba(104, 113, 149, 0.1)  [inside]
+     border-radius: 5px
+     box-shadow: 0px 4.5px 5px -1px rgb(216, 220, 234), 0px 2.5px 3px -1.5px rgb(199, 207, 233)
+     ↕ v-gap=-124px | h-gap=-200px  (Rectangle → Rectangle 2)
+  ── Rectangle 2 (rectangle)
+     ┌ local:  left=0  top=12
+     │ size:   200 × 28
+     │ abs:    left=0  top=12
+     │ edges→parent:  top=12  right=0  bottom=96  left=0
+     └─
+     opacity: 0
+     background: rgb(241, 243, 248) (#f1f3f8)
+     ↕ v-gap=28px | h-gap=-200px  (Rectangle 2 → Rectangle 2)
+  ── Rectangle 2 (rectangle)
+     ┌ local:  left=0  top=68
+     │ size:   200 × 28
+     │ abs:    left=0  top=68
+     │ edges→parent:  top=68  right=0  bottom=40  left=0
+     └─
+     opacity: 0
+     background: rgb(241, 243, 248) (#f1f3f8)
+     ↕ h-gap=-200px  (Rectangle 2 → Rectangle 2)
+  ── Rectangle 2 (rectangle)
+     ┌ local:  left=0  top=96
+     │ size:   200 × 28
+     │ abs:    left=0  top=96
+     │ edges→parent:  top=96  right=0  bottom=12  left=0
+     └─
+     opacity: 0
+     background: rgb(241, 243, 248) (#f1f3f8)
+     ↕ v-gap=-84px | h-gap=-200px  (Rectangle 2 → Rectangle 2)
+  ── Rectangle 2 (rectangle)
+     ┌ local:  left=0  top=40
+     │ size:   200 × 28
+     │ abs:    left=0  top=40
+     │ edges→parent:  top=40  right=0  bottom=68  left=0
+     └─
+     opacity: 0
+     background: rgb(241, 243, 248) (#f1f3f8)
+     ↕ v-gap=-51px | h-gap=-188px  (Rectangle 2 → Circular)
+  ── Circular (text)
+     ┌ local:  left=12  top=17
+     │ size:   150 × 18
+     │ abs:    left=12  top=17
+     │ edges→parent:  top=17  right=38  bottom=101  left=12
+     │ constraints: fixed-height
+     └─
+     font-family: CircularStd-Book
+     font-size: 14px
+     color: rgb(46, 47, 88)
+     color_hex: #2e2f58
+     text-align: left
+     text: "Circular"
+     ↕ v-gap=38px | h-gap=-150px  (Circular → Times New Roman)
+  ── Times New Roman (text)
+     ┌ local:  left=12  top=73
+     │ size:   150 × 18
+     │ abs:    left=12  top=73
+     │ edges→parent:  top=73  right=38  bottom=45  left=12
+     │ constraints: fixed-height
+     └─
+     font-family: CircularStd-Book
+     font-size: 14px
+     color: rgb(46, 47, 88)
+     color_hex: #2e2f58
+     text-align: left
+     text: "Times New Roman"
+     ↕ v-gap=10px | h-gap=-150px  (Times New Roman → Space Mono)
+  ── Space Mono (text)
+     ┌ local:  left=12  top=101
+     │ size:   150 × 18
+     │ abs:    left=12  top=101
+     │ edges→parent:  top=101  right=38  bottom=17  left=12
+     │ constraints: fixed-height
+     └─
+     font-family: CircularStd-Book
+     font-size: 14px
+     color: rgb(46, 47, 88)
+     color_hex: #2e2f58
+     text-align: left
+     text: "Space Mono"
+     ↕ v-gap=-74px | h-gap=-150px  (Space Mono → Nunito)
+  ── Nunito (text)
+     ┌ local:  left=12  top=45
+     │ size:   150 × 18
+     │ abs:    left=12  top=45
+     │ edges→parent:  top=45  right=38  bottom=73  left=12
+     │ constraints: fixed-height
+     └─
+     font-family: CircularStd-Book
+     font-size: 14px
+     color: rgb(46, 47, 88)
+     color_hex: #2e2f58
+     text-align: left
+     text: "Nunito"
+
+── Table/Header/3 (symbolMaster)
+   ┌ local:  left=1683  top=0
+   │ size:   577 × 34
+   │ layout: auto (inferred) (horizontal)
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Contacts (text)
+     ┌ local:  left=0  top=-2
+     │ size:   100 × 34
+     │ abs:    left=0  top=-2
+     │ edges→parent:  top=-2  right=477  bottom=2  left=0
+     │ constraints: fixed-width, fixed-height
+     └─
+     font-family: CircularStd-Medium
+     font-size: 24px
+     color: rgb(3, 8, 40)
+     color_hex: #030828
+     text-align: left
+     line-height: 34px
+     text: "Contacts"
+     ↕ v-gap=-24px | h-gap=21px  (Contacts → 10 contacts)
+  ── 10 contacts (text)
+     ┌ local:  left=121  top=8
+     │ size:   72 × 18
+     │ abs:    left=121  top=8
+     │ edges→parent:  top=8  right=384  bottom=8  left=121
+     │ constraints: fixed-width, fixed-height
+     └─
+     font-family: CircularStd-Book
+     font-size: 14px
+     color: rgb(103, 112, 149)
+     color_hex: #677095
+     text-align: left
+     text: "10 contacts"
+     ↕ v-gap=-15px | h-gap=-5px  (10 contacts → OPTION 1)
+  ── OPTION 1 (text)
+     ┌ local:  left=188  top=11
+     │ size:   56 × 16
+     │ abs:    left=188  top=11
+     │ edges→parent:  top=11  right=333  bottom=7  left=188
+     │ constraints: fixed-height
+     └─
+     font-family: Nunito-Light
+     font-size: 7.5px
+     color: rgb(255, 255, 255)
+     color_hex: #ffffff
+     text-align: left
+     text: "ADD NEW DEPLOYMENT"
+     ↕ v-gap=-17px | h-gap=-134px  (OPTION 1 → Line 4)
+  ── Line 4 (shapePath)
+     ┌ local:  left=110  top=10
+     │ size:   1 × 17
+     │ abs:    left=110  top=10
+     │ edges→parent:  top=10  right=466  bottom=7  left=110
+     └─
+     border: 1px solid rgb(3, 8, 40)  [center]
+     ↕ v-gap=-26px | h-gap=107px  (Line 4 → Button/Medium/Primary/Default/No-Background)
+  ── Button/Medium/Primary/Default/No-Background (symbolInstance)
+     ┌ local:  left=218  top=1
+     │ size:   113 × 34
+     │ abs:    left=218  top=1
+     │ edges→parent:  top=1  right=246  bottom=-1  left=218
+     └─
+     ↕ v-gap=-34px | h-gap=10px  (Button/Medium/Primary/Default/No-Background → Button/Medium/Primary/Default/No-Background)
+  ── Button/Medium/Primary/Default/No-Background (symbolInstance)
+     ┌ local:  left=341  top=1
+     │ size:   113 × 34
+     │ abs:    left=341  top=1
+     │ edges→parent:  top=1  right=123  bottom=-1  left=341
+     └─
+     ↕ v-gap=-34px | h-gap=10px  (Button/Medium/Primary/Default/No-Background → Button/Medium/Primary/Default/No-Background)
+  ── Button/Medium/Primary/Default/No-Background (symbolInstance)
+     ┌ local:  left=464  top=1
+     │ size:   113 × 34
+     │ abs:    left=464  top=1
+     │ edges→parent:  top=1  right=0  bottom=-1  left=464
+     └─
+
+── Avatar / Border / White (symbolMaster)
+   ┌ local:  left=2360  top=0
+   │ size:   102 × 102
+   │ layout: freeform (absolute) ()
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Oval (oval)
+     ┌ local:  left=3  top=3
+     │ size:   96 × 96
+     │ abs:    left=3  top=3
+     │ edges→parent:  top=3  right=3  bottom=3  left=3
+     │ constraints: pin-right, pin-left, pin-bottom, pin-top
+     │ aspect-ratio: locked
+     └─
+     border: 2px solid rgb(255, 255, 255)  [outside]
+
+── Buttons/Alt/Icon Subtle/Hover (symbolMaster)
+   ┌ local:  left=1049  top=124
+   │ size:   24 × 24
+   │ layout: auto (inferred) (horizontal)
+   └─
+   background: rgb(255, 255, 255) (#ffffff)
+  ── Rectangle (rectangle)
+     ┌ local:  left=0  top=0
+     │ size:   24 × 24
+     │ abs:    left=0  top=0
+     │ edges→parent:  top=0  right=0  bottom=0  left=0
+     └─
+     background: rgb(240, 242, 247) (#f0f2f7)
+     border-radius: 5px
+     ↕ v-gap=-12px | h-gap=-18px  (Rectangle → Group)
+  ── Group (group)
+     ┌ local:  left=6  top=12
+     │ size:   12 × 1.5
+     │ abs:    left=6  top=12
+     │ edges→parent:  top=12  right=6  bottom=10.5  left=6
+     │ aspect-ratio: locked
+     │ layout: freeform (absolute) ()
+     └─
+     background: rgb(104, 113, 149) (#687195)
+    ── Oval (oval)
+       ┌ local:  left=0  top=0
+       │ size:   1.5 × 1.5
+       │ abs:    left=6  top=12
+       │ edges→parent:  top=0  right=10.5  bottom=0  left=0
+       └─
+       background: rgb(46, 47, 88) (#2e2f58)
+       border: 1.4px solid rgb(46, 47, 88)  [center]
+       ↕ v-gap=-1.5px | h-gap=3.8px  (Oval → Oval)
+    ── Oval (oval)
+       ┌ local:  left=5.2  top=0
+       │ size:   1.5 × 1.5
+       │ abs:    left=11.2  top=12
+       │ edges→parent:  top=0  right=5.2  bottom=0  left=5.2
+       └─
+       background: rgb(46, 47, 88) (#2e2f58)
+       border: 1.4px solid rgb(46, 47, 88)  [center]
+       ↕ v-gap=-1.5px | h-gap=3.8px  (Oval → Oval)
+    ── Oval (oval)
+       ┌ local:  left=10.5  top=0
+       │ size:   1.5 × 1.5
+       │ abs:    left=16.5  top=12
+       │ edges→parent:  top=0  right=0  bottom=0  left=10.5
+       └─
+       background: rgb(46, 47, 88) (#2e2f58)
+       border: 1.4px solid rgb(46, 47, 88)  [center]
+

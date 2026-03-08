@@ -1,0 +1,49 @@
+<form [formGroup]="form" class="panel-form">
+
+  <!-- Work Order Name -->
+  <app-form-field
+    label="Work Order Name"
+    type="text"
+    [control]="nameControl"
+    placeholder="Acme Inc."
+    [errors]="nameControl.invalid && nameControl.touched ? ['Work order name is required.'] : []"
+  ></app-form-field>
+
+  <!-- Status -->
+  <app-form-field
+    label="Status"
+    type="dropdown"
+    [control]="statusControl"
+    placeholder="Select status"
+    [items]="statusOptions"
+    [errors]="statusControl.invalid && statusControl.touched ? ['Status is required.'] : []"
+  >
+    <ng-template #labelTemplate let-item>
+      <app-badge [variant]="item.value">{{ item.label }}</app-badge>
+    </ng-template>
+  </app-form-field>
+
+  <!-- End Date -->
+  <app-form-field
+    label="End date"
+    type="datepicker"
+    [control]="endDateControl"
+    [errors]="endDateErrors"
+  ></app-form-field>
+
+  <!-- Start Date -->
+  <app-form-field
+    label="Start date"
+    type="datepicker"
+    [control]="startDateControl"
+    [errors]="startDateControl.invalid && startDateControl.touched ? ['Start date is required.'] : []"
+  ></app-form-field>
+
+  <!-- Overlap error -->
+  @if (overlapError) {
+    <div class="overlap-error">
+      This work order overlaps with an existing order on the same work center. Please adjust the dates.
+    </div>
+  }
+
+</form>

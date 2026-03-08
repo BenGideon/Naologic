@@ -1,0 +1,70 @@
+<div class="form-field">
+  <label class="field-label" [for]="fieldId">{{ label }}</label>
+
+  @switch (type) {
+    @case ('text') {
+      <input
+        class="field-input"
+        type="text"
+        [id]="fieldId"
+        [formControl]="control"
+        [placeholder]="placeholder"
+        [class.field-input--error]="control.invalid && control.touched"
+      />
+    }
+    @case ('dropdown') {
+      <ng-select
+        class="field-input"
+        [labelForId]="fieldId"
+        [formControl]="control"
+        [items]="items"
+        [bindValue]="bindValue"
+        [bindLabel]="bindLabel"
+        [clearable]="false"
+        [searchable]="false"
+        [placeholder]="placeholder"
+      >
+        <ng-template ng-label-tmp let-item="item">
+          @if (labelTemplate) {
+            <ng-container *ngTemplateOutlet="labelTemplate; context: { $implicit: item, item: item }"></ng-container>
+          } @else {
+            {{ item[bindLabel] }}
+          }
+        </ng-template>
+        <ng-template ng-option-tmp let-item="item">
+          <span>{{ item[bindLabel] }}</span>
+        </ng-template>
+      </ng-select>
+    }
+    @case ('datepicker') {
+      <div class="date-field-wrapper">
+        <div
+          class="field-input date-display"
+          [id]="fieldId"
+          role="button"
+          tabindex="0"
+          [attr.aria-label]="label"
+          [attr.aria-expanded]="showPicker"
+          [class.field-input--error]="control.invalid && control.touched"
+          [class.date-display--open]="showPicker"
+          (click)="togglePicker()"
+          (keydown.enter)="togglePicker()"
+          (keydown.space)="togglePicker()"
+        >
+          {{ formatStructDisplay(control.value) || placeholder || 'MM.DD.YYYY' }}
+        </div>
+        @if (showPicker) {
+          <ngb-datepicker
+            [formControl]="control"
+            class="date-picker"
+            (dateSelect)="onDateSelect()"
+          ></ngb-datepicker>
+        }
+      </div>
+    }
+  }
+
+  @for (error of errors; track error) {
+    <span class="field-error">{{ error }}</span>
+  }
+</div>

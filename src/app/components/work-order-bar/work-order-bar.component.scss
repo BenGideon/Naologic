@@ -1,0 +1,52 @@
+.wo-bar {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  min-width: 114px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px;
+  cursor: pointer;
+  overflow: visible;
+  z-index: 2;
+
+  &--menu-open {
+    z-index: 100;
+  }
+
+  // Status-based colors
+  &--open {
+    background: var(--color-open-bar-bg);
+    border-color: var(--color-open-bar-border);
+  }
+  &--in-progress {
+    background: var(--color-in-progress-bar-bg);
+    border-color: var(--color-in-progress-bar-border);
+  }
+  &--complete {
+    background: var(--color-complete-bar-bg);
+    border-color: var(--color-complete-bar-border);
+  }
+  &--blocked {
+    background: var(--color-blocked-bar-bg);
+    border-color: var(--color-blocked-bar-border);
+  }
+}
+
+.wo-bar__name {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-dark-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.wo-bar__edit-dropdown {
+  margin-left: auto;
+}

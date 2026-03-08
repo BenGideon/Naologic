@@ -1,0 +1,22 @@
+<ng-select
+  class="action-menu-select"
+  [items]="menuItems"
+  bindLabel="label"
+  [(ngModel)]="selectedAction"
+  [searchable]="false"
+  [clearable]="false"
+  (change)="onActionSelected($event)"
+  (open)="onOpen()"
+  (close)="onClose()"
+  aria-label="Options"
+>
+  <ng-template ng-label-tmp>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </ng-template>
+
+  <ng-template ng-option-tmp let-item="item">
+    {{ item.label }}
+  </ng-template>
+</ng-select>

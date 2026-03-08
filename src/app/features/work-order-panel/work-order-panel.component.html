@@ -1,0 +1,19 @@
+@if (config && form) {
+  <!-- Overlay -->
+  <div class="panel-overlay" (click)="cancel()"></div>
+
+  <!-- Slide-out panel -->
+  <div class="panel" [class.panel--closing]="isClosing" role="dialog" aria-modal="true" aria-label="Work Order Details">
+    <app-panel-header
+      [isEdit]="isEdit"
+      (cancelClicked)="cancel()"
+      (submitClicked)="submit()"
+    ></app-panel-header>
+
+    <app-work-order-form
+      [form]="form"
+      [overlapError]="overlapError"
+      [statusOptions]="statusOptions"
+    ></app-work-order-form>
+  </div>
+}

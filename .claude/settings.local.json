@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(jq -r '.. | select\\(.name? == \"\"Status\"\" and .symbolID?\\) | {name: .name, symbolID: .symbolID}')",
+      "Bash(jq -r '.. | select\\(.name? == \"\"Buttons/Primary/Active/Default/Main\"\"\\) | {name: .name, fills: .style.fills, borderRadius: .fixedRadius, frame: .frame}')",
+      "Bash(jq -r '.. | select\\(.name? == \"\"Work Order Schedule - Default\"\"\\) | .layers | length')",
+      "Bash(jq -r '[.. | objects | select\\(\\(.name | type == \"\"string\"\"\\) and \\(.name | contains\\(\"\"Button\"\"\\) or .name | contains\\(\"\"Primary\"\"\\)\\)\\) | {name: .name, type: ._class}] | .[]')",
+      "Bash(jq -r '[.. | objects | select\\(\\(.name | type == \"\"string\"\"\\) and \\(.name == \"\"Current month\"\"\\)\\) | {name: .name, type: ._class, fill: .style.fills[0].color, height: .frame.height, width: .frame.width}]')",
+      "Bash(jq -r '[.. | objects | select\\(\\(.name | type == \"\"string\"\"\\) and \\(.name == \"\"Click to add dates\"\"\\)\\) | {name: .name, type: ._class}]')",
+      "Bash(jq -r '[.. | objects | select\\(\\(.name | type == \"\"string\"\"\\) and \\(.name | test\\(\"\"Header|header|NAO|LOGIC|Work Center\"\"\\)\\)\\) | {name: .name, type: ._class}] | .[]')"
+    ]
+  }
+}

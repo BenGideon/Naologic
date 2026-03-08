@@ -1,0 +1,28 @@
+<app-timescale-controls
+  [zoom]="zoom()"
+  (zoomChange)="onZoomChange($event)"
+></app-timescale-controls>
+
+<!-- Scrollable timeline container -->
+<div class="timeline-wrapper" #timelineScroll>
+
+  <!-- Today vertical indicator -->
+  <app-vertical-indicator [leftPx]="todayLinePx()"></app-vertical-indicator>
+
+  <app-timeline-table
+    [workCenters]="workCenters()"
+    [columns]="columns()"
+    [zoom]="zoom()"
+    [bars]="allBars()"
+    (rowClicked)="onRowClick($event.event, $event.workCenterId)"
+    (editBar)="onEditBar($event)"
+    (deleteBar)="onDeleteBar($event)"
+  ></app-timeline-table>
+</div>
+
+<!-- Slide-out panel -->
+<app-work-order-panel
+  [config]="panelConfig()"
+  [workCenters]="workCenters()"
+  (closed)="onPanelClose()"
+></app-work-order-panel>

@@ -1,0 +1,10 @@
+<div class="panel-header">
+  <div class="panel-header-left">
+    <h2 class="panel-title">Work Order Details</h2>
+    <p class="panel-subtitle">Specify the dates, name and status for this order</p>
+  </div>
+  <div class="panel-header-actions">
+    <app-button variant="secondary" (clicked)="cancelClicked.emit()">Cancel</app-button>
+    <app-button variant="primary" (clicked)="submitClicked.emit()">{{ isEdit ? 'Save' : 'Create' }}</app-button>
+  </div>
+</div>

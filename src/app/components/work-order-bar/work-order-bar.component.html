@@ -1,0 +1,16 @@
+<div
+  class="wo-bar wo-bar--{{ workOrder.data.status }}"
+  [class.wo-bar--menu-open]="isMenuOpen"
+  [style.left.px]="leftPx"
+  [style.width.px]="widthPx"
+>
+  <span class="wo-bar__name">{{ workOrder.data.name }}</span>
+  <app-badge [variant]="workOrder.data.status">{{ statusLabel }}</app-badge>
+
+  <app-work-order-edit-menu-dropdown
+    (editClicked)="onEdit()"
+    (deleteClicked)="onDelete()"
+    (menuOpenChange)="isMenuOpen = $event"
+    class="wo-bar__edit-dropdown"
+  ></app-work-order-edit-menu-dropdown>
+</div>

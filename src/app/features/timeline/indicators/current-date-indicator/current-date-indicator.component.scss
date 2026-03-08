@@ -1,0 +1,30 @@
+// Host is positioned absolutely inside .cell-timeline-inner
+:host {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10; // above work-order-bar (z-index: 2)
+}
+
+.current-date-indicator {
+  height: 22px;
+  border-radius: 5px;
+  background-color: var(--color-current-month-bg);
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+
+  &--padded {
+    padding: 2px 8px;
+  }
+}
+
+.current-date-indicator__label {
+  height: 18px;
+  color: var(--color-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  white-space: nowrap;
+  overflow: hidden;
+  line-height: var(--line-height-base);
+}

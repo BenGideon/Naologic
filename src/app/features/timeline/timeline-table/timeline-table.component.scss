@@ -1,0 +1,151 @@
+// ── Dimensions ────────────────────────────────────────────────────────────────
+$left-panel-width: 382px;
+$row-height: 48px;
+$header-height: 34px;
+
+// ── Table ─────────────────────────────────────────────────────────────────────
+.timeline-table {
+  height: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+// ── Header row ────────────────────────────────────────────────────────────────
+
+// Sticky corner cell (Work Center label)
+.col-work-center {
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 15;
+  width: $left-panel-width;
+  min-width: $left-panel-width;
+  height: $header-height;
+  padding: 0 31px;
+  text-align: left;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-secondary);
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-divider);
+  border-right: 1px solid var(--color-divider);
+  white-space: nowrap;
+}
+
+// Timeline column headers
+.col-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: $header-height;
+  vertical-align: middle;
+  // padding: 0 0 6px 8px;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-divider);
+  border-right: 1px solid var(--color-divider);
+  font-weight: var(--font-weight-normal);
+  text-align: center;
+  &--current {
+    background: var(--color-current-month-bg);
+  }
+}
+
+.current-label {
+  position: absolute;
+  top: 4px;
+  left: 8px;
+  font-size: var(--font-size-xs);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+}
+
+.col-header__label {
+  font-size: var(--font-size-base);
+  color: var(--color-secondary);
+  white-space: nowrap;
+}
+
+// ── Body rows ─────────────────────────────────────────────────────────────────
+.timeline-row {
+  height: $row-height;
+  cursor: pointer;
+  border-bottom: none;
+
+  &--first {
+    height: 60px;
+
+    .cell-work-center {
+      height: 60px;
+    }
+
+    .cell-timeline-inner {
+      height: 60px;
+    }
+  }
+}
+
+// Sticky work center name cell
+.cell-work-center {
+  position: sticky;
+  left: 0;
+  z-index: 110;
+  width: $left-panel-width;
+  min-width: $left-panel-width;
+  height: $row-height;
+  padding: 0 31px;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-dark-text);
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-divider);
+  border-right: 1px solid var(--color-divider);
+  white-space: nowrap;
+  transition: background 0.1s;
+  line-height: var(--line-height-sm);
+  &--hovered {
+    background-color: var(--color-row-alt);
+  }
+}
+
+// Timeline data cell (spans all columns)
+.cell-timeline {
+  height: $row-height;
+  padding: 0;
+}
+
+// Positioning context for grid lines + bars
+.cell-timeline-inner {
+  position: relative;
+  display: flex;
+  height: $row-height;
+  transition: background 0.1s;
+}
+
+.cell-timeline--hovered .cell-timeline-inner {
+  background: var(--color-row-hover);
+}
+
+// ── Grid line cells ───────────────────────────────────────────────────────────
+.timeline-cell {
+  flex-shrink: 0;
+  height: 100%;
+  border-right: 1px solid var(--color-divider);
+  background: color-mix(in srgb, var(--color-current-month-bg) 15%, transparent);
+
+  // &--current {
+  //   background: color-mix(in srgb, var(--color-current-month-bg) 15%, transparent);
+  // }
+}
+
+// ── Fill row — expands to fill remaining viewport height below data rows ───────
+.timeline-row--fill {
+  .cell-work-center {
+    height: 100%;
+  }
+
+  .cell-timeline-inner {
+    height: 100%;
+  }
+}

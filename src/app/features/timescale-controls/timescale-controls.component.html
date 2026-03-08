@@ -1,0 +1,8 @@
+<div class="timescale-wrapper">
+  <div class="timescale-bar">
+<span class="timescale-label">Timescale</span>
+<ng-select class="zoom-select" [items]="zoomOptions" bindValue="value" bindLabel="label" [clearable]="false"
+  [searchable]="false" [ngModel]="zoom" (ngModelChange)="onZoomChange($event)"></ng-select>
+  </div>
+ 
+</div>
